@@ -1,0 +1,10 @@
+{
+  "id": "uuid-frontmatter",
+  "name": "UUID Frontmatter",
+  "version": "1.2.0",
+  "minAppVersion": "1.0.0",
+  "description": "Generate a UUIDv4 and add it to the note's YAML frontmatter as 'uuid'. Creates frontmatter if missing. Optional auto-add on new notes with ignore list.",
+  "author": "Clair High",
+  "authorUrl": "https://clair.bike",
+  "isDesktopOnly": false
+}
